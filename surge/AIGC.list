@@ -206,9 +206,13 @@ DOMAIN-SUFFIX,console.aws.a2z.com
 DOMAIN-SUFFIX,context7.com
 DOMAIN-SUFFIX,continue.dev
 DOMAIN-SUFFIX,copilot-stg.com
+# 下述为microsoft copilot能用的规则
 DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,office.com
+# 上述为microsoft copilot能用的规则
 DOMAIN-SUFFIX,coze.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,crewai.com
