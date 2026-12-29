@@ -1,9 +1,9 @@
 # ======= microsoft copilot ========
-DOMAIN-SUFFIX,copilot.cloud.microsoft
-DOMAIN-SUFFIX,copilot.com
-DOMAIN-SUFFIX,copilot.microsoft.com
-DOMAIN-SUFFIX,cloud.microsoft
-DOMAIN-SUFFIX,office.com
+#DOMAIN-SUFFIX,copilot.cloud.microsoft
+#DOMAIN-SUFFIX,copilot.com
+#DOMAIN-SUFFIX,copilot.microsoft.com
+#DOMAIN-SUFFIX,cloud.microsoft
+#DOMAIN-SUFFIX,office.com
 
 # NAME: 深巷有喵的「AIGC」规则
 # AUTHOR: Rabbit-Spec
